@@ -209,63 +209,64 @@ export function CinematicReveal() {
           }}
         />
 
-        <div className="pointer-events-none absolute left-6 top-24 text-accent md:left-10 md:top-28">
+        <div className="pointer-events-none absolute left-6 top-24 text-cyan md:left-10 md:top-28">
           <HudFrame corner="tl" size={26} />
         </div>
-        <div className="pointer-events-none absolute right-6 top-24 text-accent md:right-10 md:top-28">
+        <div className="pointer-events-none absolute right-6 top-24 text-cyan md:right-10 md:top-28">
           <HudFrame corner="tr" size={26} />
         </div>
-        <div className="pointer-events-none absolute bottom-14 left-6 text-accent md:bottom-16 md:left-10">
+        <div className="pointer-events-none absolute bottom-14 left-6 text-cyan md:bottom-16 md:left-10">
           <HudFrame corner="bl" size={26} />
         </div>
-        <div className="pointer-events-none absolute bottom-14 right-6 text-accent md:bottom-16 md:right-10">
+        <div className="pointer-events-none absolute bottom-14 right-6 text-cyan md:bottom-16 md:right-10">
           <HudFrame corner="br" size={26} />
         </div>
 
         <div className="pointer-events-none absolute right-6 top-28 z-10 flex max-w-[46ch] flex-col items-end gap-5 text-right md:right-12 md:top-32">
-          <EyebrowBadge>TITAN II // FINAL FRAME</EyebrowBadge>
+          <EyebrowBadge>Sequence // Frame Render</EyebrowBadge>
           <div className="relative self-stretch">
             <h2
               ref={h2InevitableRef}
-              className="font-sans text-4xl font-semibold leading-[0.98] tracking-tighter text-foreground md:text-6xl lg:text-7xl"
+              className="font-sans text-4xl font-semibold leading-[1.05] tracking-tight text-white md:text-6xl lg:text-7xl"
               style={{ transition: "opacity 240ms ease-out" }}
             >
-              I am
+              The future
               <br />
-              <span className="text-accent">Inevitable.</span>
+              <span className="gradient-text">is computed</span>.
             </h2>
             <h2
               ref={h2IronManRef}
-              className="absolute inset-0 font-sans text-4xl font-semibold leading-[0.98] tracking-tighter text-foreground md:text-6xl lg:text-7xl"
+              className="absolute inset-0 font-sans text-4xl font-semibold leading-[1.05] tracking-tight text-white md:text-6xl lg:text-7xl"
               style={{ opacity: 0, transition: "opacity 240ms ease-out" }}
             >
-              And I am
+              Build
               <br />
-              <span className="text-accent">Iron Man.</span>
+              <span className="gradient-text">something real</span>.
             </h2>
           </div>
-          <p className="max-w-[42ch] font-sans text-sm leading-relaxed text-zinc-400 md:text-base">
-            Endgame &mdash; the snap heard across the universe. J.A.R.V.I.S. held the last frame so we could rebuild from it.
+          <p className="max-w-[42ch] font-sans text-base leading-relaxed text-zinc-400 md:text-lg">
+            Every frame rendered with precision. The technology that powers
+            tomorrow's most refined setups.
           </p>
         </div>
 
         <div className="pointer-events-none absolute left-6 top-20 z-10 flex items-center gap-2 md:left-10 md:top-24">
-          <div className="h-px w-8 bg-accent/60" />
-          <span className="font-mono text-[10px] uppercase tracking-[0.32em] text-zinc-400">
-            Flight Log &mdash; Archived
+          <div className="h-px w-6 bg-cyan/40" />
+          <span className="text-xs uppercase tracking-[0.2em] text-zinc-500">
+            Render Engine
           </span>
         </div>
 
         <div className="pointer-events-none absolute right-6 top-20 z-10 flex items-center gap-3 md:right-10 md:top-24">
           <span
             ref={seqReadoutRef}
-            className="font-mono text-[10px] uppercase tracking-[0.28em] text-accent"
+            className="font-mono text-[10px] uppercase tracking-[0.28em] text-cyan"
           >
             SEQ 001 / {CINE_FRAME_COUNT}
           </span>
           <span
             aria-hidden
-            className="inline-block h-1.5 w-1.5 rounded-full bg-accent shadow-[0_0_10px_rgba(212,162,47,0.85)]"
+            className="inline-block h-1.5 w-1.5 rounded-full bg-cyan shadow-[0_0_10px_rgba(34,211,238,0.85)]"
           />
         </div>
 
@@ -273,13 +274,13 @@ export function CinematicReveal() {
           <div className="mx-6 mb-3 h-px bg-white/10 md:mx-10">
             <div
               ref={progressFillRef}
-              className="h-full origin-left bg-accent"
+              className="h-full origin-left bg-cyan"
               style={{ transform: "scaleX(0)", transition: "transform 80ms linear" }}
             />
           </div>
-          <div className="mx-6 flex items-center justify-between pb-4 font-mono text-[10px] uppercase tracking-[0.28em] text-zinc-500 md:mx-10">
-            <span>MARK III // ARCHIVE</span>
-            <span>J.A.R.V.I.S. // PLAYBACK</span>
+          <div className="mx-6 flex items-center justify-between pb-4 text-xs uppercase tracking-[0.2em] text-zinc-600 md:mx-10">
+            <span>Sequence A</span>
+            <span>System Ready</span>
             <span>Scroll &darr;</span>
           </div>
         </div>
@@ -302,7 +303,7 @@ export function CinematicReveal() {
                   visible ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"
                 }`}
               >
-                <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-accent">
+                <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-cyan">
                   {b.label}
                 </span>
                 <blockquote className="mt-3 font-sans text-xl font-medium leading-snug tracking-tight text-foreground">
@@ -329,7 +330,7 @@ export function CinematicReveal() {
                   visible ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
                 }`}
               >
-                <span className="font-mono text-[9px] uppercase tracking-[0.28em] text-accent">
+                <span className="font-mono text-[9px] uppercase tracking-[0.28em] text-cyan">
                   {b.label}
                 </span>
                 <blockquote className="mt-2 font-sans text-base font-medium leading-snug text-foreground">
@@ -351,7 +352,7 @@ export function CinematicReveal() {
           className="pointer-events-none absolute bottom-24 right-6 z-10 flex flex-col items-end gap-4 md:bottom-32 md:right-12"
           style={{ opacity: 0, transition: "opacity 80ms linear" }}
         >
-          <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-accent">
+          <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-cyan">
             Next &mdash; engage
           </span>
           <a
@@ -364,16 +365,16 @@ export function CinematicReveal() {
         </div>
 
         {!loaded && (
-          <div className="absolute inset-0 z-30 flex flex-col items-center justify-center gap-5 bg-background px-6">
-            <EyebrowBadge>FLIGHT LOG // RESTORING</EyebrowBadge>
-            <div className="h-px w-60 bg-white/10 md:w-80">
+          <div className="absolute inset-0 z-30 flex flex-col items-center justify-center gap-5 bg-black px-6">
+            <EyebrowBadge>Rendering // Sequence</EyebrowBadge>
+            <div className="h-px w-48 bg-white/[0.06] md:w-64">
               <div
-                className="h-full bg-accent transition-[width] duration-150 ease-out"
+                className="h-full bg-cyan transition-[width] duration-150 ease-out"
                 style={{ width: `${Math.round(loadProgress * 100)}%` }}
               />
             </div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-zinc-500">
-              Rendering Mark III &nbsp;&middot;&nbsp; {Math.round(loadProgress * 100)}%
+            <p className="text-xs uppercase tracking-[0.2em] text-zinc-600">
+              Processing &nbsp;&middot;&nbsp; {Math.round(loadProgress * 100)}%
             </p>
           </div>
         )}

@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Stark Industries — Mark LXXXV",
+  title: "End Game — Premium Electronics & Accessories",
   description:
-    "Arc reactor online. J.A.R.V.I.S. standing by. Scroll to engage the Mark LXXXV.",
+    "Premium electronics built for performance and reliability. Headsets, laptops, mice, keyboards, monitors, and complete setups.",
   metadataBase: new URL("http://localhost:3000"),
 };
 

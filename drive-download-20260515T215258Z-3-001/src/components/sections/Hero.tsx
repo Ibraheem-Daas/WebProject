@@ -201,16 +201,16 @@ export function Hero() {
           }}
         />
 
-        <div className="pointer-events-none absolute left-6 top-24 text-accent md:left-10 md:top-28">
+        <div className="pointer-events-none absolute left-6 top-24 text-cyan md:left-10 md:top-28">
           <HudFrame corner="tl" size={26} />
         </div>
-        <div className="pointer-events-none absolute right-6 top-24 text-accent md:right-10 md:top-28">
+        <div className="pointer-events-none absolute right-6 top-24 text-cyan md:right-10 md:top-28">
           <HudFrame corner="tr" size={26} />
         </div>
-        <div className="pointer-events-none absolute bottom-14 left-6 text-accent md:bottom-16 md:left-10">
+        <div className="pointer-events-none absolute bottom-14 left-6 text-cyan md:bottom-16 md:left-10">
           <HudFrame corner="bl" size={26} />
         </div>
-        <div className="pointer-events-none absolute bottom-14 right-6 text-accent md:bottom-16 md:right-10">
+        <div className="pointer-events-none absolute bottom-14 right-6 text-cyan md:bottom-16 md:right-10">
           <HudFrame corner="br" size={26} />
         </div>
 
@@ -219,62 +219,62 @@ export function Hero() {
           className="absolute inset-x-0 bottom-0 z-10 flex flex-col items-start gap-5 px-6 pb-24 md:px-12 md:pb-28"
           style={{ transition: "opacity 80ms linear" }}
         >
-          <EyebrowBadge>MARK LXXXV // STARK INDUSTRIES // ONLINE</EyebrowBadge>
-          <h1 className="max-w-[14ch] font-sans text-5xl font-semibold leading-[0.95] tracking-tighter text-foreground md:text-7xl lg:text-8xl">
-            I am
+          <EyebrowBadge>End Game // Premium Electronics</EyebrowBadge>
+          <h1 className="max-w-[16ch] font-sans text-5xl font-semibold leading-[1.05] tracking-tight text-white md:text-7xl lg:text-8xl">
+            Gear Built for
             <br />
-            <span className="text-accent">Iron Man.</span>
+            <span className="gradient-text">the End Game</span>.
           </h1>
-          <p className="max-w-[42ch] font-sans text-sm leading-relaxed text-zinc-400 md:text-base">
-            Mark LXXXV nanotech suit. Arc reactor calibrated. Scroll to run a full
-            system diagnostic — J.A.R.V.I.S. is holding on the line.
+          <p className="max-w-[50ch] font-sans text-base leading-relaxed text-zinc-400 md:text-lg">
+            Premium electronics, accessories, and complete setups built for
+            performance, precision, and reliability.
           </p>
         </div>
 
         <div
           ref={bigLeftTextRef}
-          className="pointer-events-none absolute bottom-24 left-6 z-10 hidden max-w-[58%] flex-col gap-5 md:flex md:bottom-28 md:left-12"
+          className="pointer-events-none absolute bottom-24 left-6 z-10 hidden max-w-[58%] flex-col gap-4 md:flex md:bottom-28 md:left-12"
           style={{ opacity: 0, transition: "opacity 80ms linear" }}
         >
-          <span className="inline-flex items-center gap-2.5 font-mono text-[10px] uppercase tracking-[0.3em] text-accent">
-            <span aria-hidden className="inline-block h-1.5 w-1.5 rounded-full bg-accent shadow-[0_0_10px_rgba(212,162,47,0.85)]" />
-            Protocol &mdash; Mk LXXXV
+          <span className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-cyan">
+            <span aria-hidden className="inline-block h-1 w-1 rounded-full bg-cyan shadow-[0_0_8px_rgba(34,211,238,0.8)]" />
+            Premium Collection
           </span>
-          <h2 className="font-sans font-semibold leading-[0.88] tracking-tighter text-foreground text-[clamp(4rem,9.5vw,9rem)]">
-            Build
+          <h2 className="font-sans font-semibold leading-[0.95] tracking-tight text-white text-[clamp(3rem,8vw,7rem)]">
+            Gear
             <br />
-            with <span className="text-accent">Devini</span>
+            <span className="gradient-text">Upgraded</span>
           </h2>
-          <p className="max-w-[36ch] font-mono text-[11px] uppercase tracking-[0.22em] text-zinc-400">
-            Interfaces &amp; products, engineered like the Mark LXXXV.
+          <p className="max-w-[32ch] text-sm text-zinc-400">
+            Complete setups engineered for performance.
           </p>
         </div>
 
         <div className="pointer-events-none absolute left-6 top-20 z-10 flex items-center gap-2 md:left-10 md:top-24">
-          <div className="h-px w-8 bg-accent/60" />
-          <span className="font-mono text-[10px] uppercase tracking-[0.32em] text-zinc-400">
-            Telemetry Link &mdash; Live
+          <div className="h-px w-6 bg-cyan/40" />
+          <span className="text-xs uppercase tracking-[0.2em] text-zinc-500">
+            Store
           </span>
         </div>
 
         <div className="pointer-events-none absolute right-6 top-20 z-10 flex items-center gap-3 md:right-10 md:top-24">
-          <span className="font-mono text-[10px] uppercase tracking-[0.32em] text-zinc-400">
-            Arc Reactor
+          <span className="text-xs uppercase tracking-[0.2em] text-zinc-500">
+            Products
           </span>
           <span
             ref={powerReadoutRef}
-            className="font-mono text-[10px] uppercase tracking-[0.22em] text-accent"
+            className="text-xs uppercase tracking-[0.16em] text-cyan"
           >
-            87.3%
+            100%
           </span>
-          <span aria-hidden className="inline-block h-1.5 w-1.5 rounded-full bg-accent shadow-[0_0_10px_rgba(212,162,47,0.85)]" />
+          <span aria-hidden className="inline-block h-1 w-1 rounded-full bg-cyan shadow-[0_0_8px_rgba(34,211,238,0.8)]" />
         </div>
 
         <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10">
           <div className="mx-6 mb-3 h-px bg-white/10 md:mx-10">
             <div
               ref={progressFillRef}
-              className="h-full origin-left bg-accent"
+              className="h-full origin-left bg-cyan"
               style={{ transform: "scaleX(0)", transition: "transform 80ms linear" }}
             />
           </div>
@@ -308,7 +308,7 @@ export function Hero() {
                 </blockquote>
                 <figcaption className="mt-4 flex items-center justify-between">
                   <span className="font-sans text-sm text-zinc-300">{d.speaker}</span>
-                  <span className="font-mono text-[10px] uppercase tracking-[0.24em] text-accent">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.24em] text-cyan">
                     {d.film}
                   </span>
                 </figcaption>
@@ -336,7 +336,7 @@ export function Hero() {
                   <span className="font-sans text-xs text-zinc-300">
                     {d.speaker}
                   </span>
-                  <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-accent">
+                  <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-cyan">
                     {d.film}
                   </span>
                 </figcaption>
@@ -346,16 +346,16 @@ export function Hero() {
         </div>
 
         {!loaded && (
-          <div className="absolute inset-0 z-30 flex flex-col items-center justify-center gap-5 bg-background px-6">
-            <EyebrowBadge>SUIT UP PROTOCOL // BOOTING</EyebrowBadge>
-            <div className="h-px w-60 bg-white/10 md:w-80">
+          <div className="absolute inset-0 z-30 flex flex-col items-center justify-center gap-5 bg-black px-6">
+            <EyebrowBadge>End Game // Loading</EyebrowBadge>
+            <div className="h-px w-48 bg-white/[0.06] md:w-64">
               <div
-                className="h-full bg-accent transition-[width] duration-150 ease-out"
+                className="h-full bg-cyan transition-[width] duration-150 ease-out"
                 style={{ width: `${Math.round(loadProgress * 100)}%` }}
               />
             </div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-zinc-500">
-              Loading Mark LXXXV &nbsp;&middot;&nbsp; {Math.round(loadProgress * 100)}%
+            <p className="text-xs uppercase tracking-[0.2em] text-zinc-600">
+              Preparing Collection &nbsp;&middot;&nbsp; {Math.round(loadProgress * 100)}%
             </p>
           </div>
         )}

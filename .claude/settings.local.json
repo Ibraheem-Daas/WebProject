@@ -4,7 +4,8 @@
       "Bash(Get-ChildItem -Directory)",
       "Bash(Select-Object Name)",
       "Bash(npm install *)",
-      "Bash(npm run *)"
+      "Bash(npm run *)",
+      "Bash(curl *)"
     ]
   }
 }
